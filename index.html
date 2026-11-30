@@ -637,7 +637,7 @@ main{min-height:150vh}
       </div>
       <p class="ctt">WhatsApp (54) 99692-8531<br>Dani__mf@hotmail.com</p>
     </div>
-    <p class="nota">Limites municipais conforme a malha do IBGE. As posições dos marcadores são aproximadas; o botão Abrir no Google Maps leva ao endereço. Valores e horários mudam: confirme com o local antes de sair. Agenda conferida em 16/11/2026. Os lugares fora da Serra ainda não foram conferidos um a um.</p>
+    <p class="nota">Limites municipais conforme a malha do IBGE. As posições dos marcadores são aproximadas; o botão Abrir no Google Maps leva ao endereço. Valores e horários mudam: confirme com o local antes de sair. Agenda conferida em 30/11/2026. Os lugares fora da Serra ainda não foram conferidos um a um.</p>
   </section>
   </div>
  </div>
@@ -2448,46 +2448,45 @@ const LUGARES = L.concat(RESTAURANTES).map(a => {
 
 const EVENTOS = [
  // ---------- SERRA GAÚCHA ----------
- {c:'caxias-do-sul',p:'consulte',a:1,n:'Abertura do Natal Brilha Caxias',i:'2026-11-18',f:'2026-11-18',b:'Em frente à Catedral Diocesana, Centro',d:'Show de Serginho Moah às 20h e acendimento da iluminação natalina da Rua Sinimbu. Roda-gigante e Casa do Papai Noel na Praça Dante Alighieri.'},
- {c:'bento-goncalves',p:'gratis',a:1,n:'4º Festival Bento',i:'2026-11-07',f:'2026-11-22',b:'Praça da Igreja Redonda (Praça Achyles Mincarone)',d:'Shows gratuitos nos dias 7 e 8 e 21 e 22 de novembro: Ultramen (7), Elixir (8), Claus e Vanessa (21) e Bob Maycon (22), entre outros.',k:'Sábados a partir das 18h e domingos a partir das 17h.'},
+ {c:'caxias-do-sul',p:'consulte',a:1,n:'Natal Brilha Caxias 2026',i:'2026-11-18',f:'2026-12-27',b:'Rua Sinimbu e Praça Dante Alighieri, Centro',d:'Iluminação natalina em nove quadras da Rua Sinimbu, roda-gigante e Casa do Papai Noel na Praça Dante Alighieri, presépio e coreto com artistas locais.'},
  {c:'gramado',p:'misto',a:1,n:'41º Natal Luz de Gramado',i:'2026-10-22',f:'2027-01-17',b:'Centro de Gramado',lat:-29.3788,lon:-50.8748,d:'Vila de Natal, Show de Acendimento e Parada de Natal são gratuitos. Grande Desfile e Nativitaten têm ingresso.'},
  {c:'canela',p:'gratis',a:1,n:'39º Sonho de Natal de Canela',i:'2026-10-30',f:'2027-01-10',b:'Praça João Corrêa e Catedral de Pedra',lat:-29.3643,lon:-50.814,d:'Programação natalina gratuita no centro de Canela.'},
  {c:'nova-petropolis',p:'gratis',a:1,n:'Magia do Natal de Nova Petrópolis',i:'2026-11-14',f:'2027-01-03',b:'Rua Coberta e Praça das Flores',lat:-29.3763,lon:-51.1122,d:'Música, dança, teatro e feira natalina na praça central, de sexta a domingo.'},
- {c:'caxias-do-sul',p:'gratis',a:1,n:'O Grande Espetáculo de Natal Magnabosco',i:'2026-11-28',f:'2026-11-29',b:'Praça Dante Alighieri, junto à Casa Magnabosco',d:'10ª edição do espetáculo de Natal ao ar livre, "A Luz que Atravessa o Tempo", com música, dança, circo e poesia. Às 20h, cerca de uma hora.',k:'Entrada gratuita. Chegue cedo para pegar lugar.'},
  {c:'bento-goncalves',p:'gratis',a:1,n:'5º Natal nos Vinhedos',i:'2026-11-27',f:'2026-12-12',b:'Vale dos Vinhedos, RS-444, km 21',d:'Seis noites de shows gratuitos (27 e 28/11, 4, 5, 11 e 12/12), Vila de Natal com artesãos e rota de enogastronomia com mais de 35 marcas.',k:'Expresso Natal nos Vinhedos sai da Vinícola Aurora (passaporte R$ 40).'},
+ {c:'bento-goncalves',p:'consulte',a:1,n:'Natal Bento na Via del Vino',i:'2026-12-04',f:'2026-12-20',b:'Via del Vino, Centro',d:'Programação natalina oficial de Bento Gonçalves nos fins de semana de 4 a 6, 11 a 13 e 18 a 20 de dezembro.'},
+ {c:'bento-goncalves',p:'consulte',a:1,n:'Bento Jazz Festival',i:'2026-12-05',f:'2026-12-06',b:'Praça São Bento',d:'Festival de jazz dentro da programação do Natal Bento.'},
+ {c:'bento-goncalves',p:'consulte',a:0,n:'Natal sobre Trilhos',i:'2026-12-05',f:'2026-12-19',b:'Estação Maria Fumaça, Parque Cultural Epopeia Italiana',d:'Passeios natalinos de Maria Fumaça nos sábados 5, 12 e 19 de dezembro, às 18h40 e às 21h.'},
  {c:'garibaldi',p:'gratis',a:1,n:'Natal Borbulhante 2026',i:'2026-11-27',f:'2027-01-06',b:'Centro Histórico e Praça Loureiro da Silva',d:'Vila Natalina, shows de quinta a domingo, Parada de Natal, neve artificial e Papai Noel, com barracas de grostoli, crepes e espumantes.'},
- {c:'carlos-barbosa',p:'consulte',a:1,n:'Natal no Caminho das Estrelas',i:'2026-11-28',f:'2027-01-06',b:'Centro, Rua Rio Branco',d:'Arcos iluminados, 70 árvores decoradas, chegada do Papai Noel, Paradas de Natal, happy hours e Feira de Natal.',k:'Abertura prevista para 28/11. Confira a programação no site da prefeitura.'},
- {c:'farroupilha',p:'consulte',a:0,n:'Festival do Chopp de Farroupilha',i:'2026-11-27',f:'2026-11-29',b:'Farroupilha (local a confirmar)',d:'Festival com as cervejarias locais.',k:'Local ainda a confirmar pela prefeitura.'},
+ {c:'carlos-barbosa',p:'consulte',a:1,n:'Natal no Caminho das Estrelas',i:'2026-11-28',f:'2027-01-05',b:'Palco da Estação e Rua Buarque de Macedo, Centro',d:'Feira de Natal no Parque da Estação (sextas e sábados até 13/12), shows no Palco da Estação em 4, 11 e 18/12 e Paradas de Natal às 20h em 5 e 12/12, seguidas de show.',k:'Noite Estrelada em 10/12, com comércio aberto até as 22h.'},
+ {c:'flores-da-cunha',p:'consulte',a:1,n:'Abertura do Sinos de Natal',i:'2026-12-01',f:'2026-12-01',b:'Praça da Bandeira, Av. 25 de Julho, Centro',d:'Abertura da programação natalina de Flores da Cunha.'},
+ {c:'flores-da-cunha',p:'consulte',a:0,n:'Menarosto La Cantinetta',i:'2026-12-06',f:'2026-12-06',b:'La Cantinetta, Rua Uva Itália, 700, Otávio Rocha',d:'Almoço típico de menarosto (espeto giratório) no distrito de Otávio Rocha.'},
+ {c:'cambara-do-sul',p:'gratis',a:0,n:'RodaCine: Anahy de las Misiones, 30 anos',i:'2026-12-05',f:'2026-12-05',b:'Rua Coberta, Praça São José',d:'Sessão especial gratuita do filme Anahy de las Misiones, de Sérgio Silva, nos 30 anos do lançamento.'},
+ {c:'farroupilha',p:'gratis',a:1,n:'Festival do Moscatel: Edição Garden',i:'2026-12-05',f:'2026-12-05',b:'Vinícola Cappelletti',d:'Segunda data da edição ao ar livre do festival, das 15h às 21h, com Musical Kremony, Robson Gervasoni e Banda, comidas dos Clubes de Mães e vinícolas da cidade.',k:'Entrada livre; taça oficial R$ 20 com degustação de 100 ml de moscatel.'},
  {c:'farroupilha',p:'consulte',a:1,n:'Vivere',i:'2026-12-11',f:'2026-12-11',b:'Largo Carlos Fetter',d:'Música, gastronomia e vinícolas na festa de aniversário de Farroupilha.'},
  {c:'farroupilha',p:'gratis',a:1,n:'Inesquecível Natal de Todos',i:'2026-12-12',f:'2026-12-12',b:'Largo Carlos Fetter',d:'Abertura do Natal de Farroupilha com a chegada do Papai Noel.'},
+ {c:'caxias-do-sul',p:'consulte',a:1,n:'23º Fuscaxias',i:'2026-12-13',f:'2026-12-13',b:'Estacionamento da Biblioteca Central da UCS, Rua Francisco Getúlio Vargas, 1130',d:'Encontro de Fuscas e carros antigos, com o tema "O passado desembarca aqui".'},
  {c:'dois-irmaos',p:'consulte',a:1,n:'Natal dos Anjos',i:'2026-11-19',f:'2027-01-06',b:'Centro de Dois Irmãos',d:'Programação de Natal com decoração temática de anjos pela cidade.'},
  {c:'santa-maria-do-herval',p:'consulte',a:1,n:'Feliz Natal em Herval',i:'2026-12-04',f:'2026-12-31',b:'Centro de Santa Maria do Herval',d:'20º Fröhliche Weihnachten im Teewald, o Natal de tradição alemã do município.'},
  {c:'jaquirana',p:'pago',a:1,n:'Rodeio Nacional de Jaquirana',i:'2026-12-17',f:'2026-12-20',b:'Parque de rodeios de Jaquirana',d:'Rodeio crioulo com provas campeiras, gineteadas e bailes.'},
  {c:'gramado',p:'consulte',a:0,n:'Simplesmente Natal no GATZZ',i:'2026-10-19',f:'2027-01-11',b:'GATZZ Fondue & Show',d:'Espetáculo natalino com fondue, música e dança, na 4ª temporada.'},
- {c:'caxias-do-sul',p:'pago',a:1,n:'17º Mississippi Delta Blues Festival',i:'2026-11-19',f:'2026-11-21',b:'Rua Vinte de Setembro, junto à antiga Cervejaria Leonardelli',d:'O maior festival de blues da América Latina, com cinco palcos, Blues Etílicos, Sax Gordon e Sheryl Youngblood, além do Bazar Juntim.',k:'Ingressos na Uniticket, de R$ 62,50 a R$ 230.'},
- {c:'carlos-barbosa',p:'consulte',a:1,n:'3º Festival da Consciência Negra',i:'2026-11-20',f:'2026-11-20',b:'Palco da Estação',d:'Shows a partir das 16h com Chiquinho Divilas e DJ NM Beats, e espaço de gastronomia e cultura.',k:'Com chuva, passa para a Rua Coberta.'},
- {c:'caxias-do-sul',p:'consulte',a:1,n:'6ª Caminhada pelo Fim da Violência contra Mulheres e Meninas',i:'2026-11-29',f:'2026-11-29',b:'Caxias do Sul (local a confirmar)',d:'Caminhada de conscientização pelo fim da violência contra mulheres e meninas.'},
- {c:'farroupilha',p:'gratis',a:1,n:'Festival do Moscatel: Edição Garden',i:'2026-12-05',f:'2026-12-05',b:'Vinícola Cappelletti',d:'Segunda data da edição ao ar livre do festival, das 15h às 21h, com Musical Kremony, Robson Gervasoni e Banda, comidas dos Clubes de Mães e vinícolas da cidade.',k:'Entrada livre; taça oficial R$ 20 com degustação de 100 ml de moscatel.'},
  // ---------- OUTRAS REGIÕES ----------
- {c:'teutonia',p:'consulte',a:0,n:'Festival de Música de Teutônia 2026',i:'2026-11-15',f:'2026-11-22',b:'Colégio Teutônia, igrejas e espaços públicos',d:'Coros, grupos instrumentais, recital e oficinas pela cidade. Programação em festivaldemusicadeteutonia.com.br.'},
- {c:'sao-miguel-das-missoes',p:'gratis',a:1,n:'Vozes do Patrimônio: Missões 400 anos',i:'2026-11-20',f:'2026-11-20',b:'Sítio Histórico de São Miguel Arcanjo',d:'Espetáculo com música, teatro e projeções 2D e 3D sobre a história das Missões, às 19h. Feira Origens Guarani a partir das 16h.'},
- {c:'ivoti',p:'gratis',a:0,n:'Mostra Mãos da Terra, de Chris Proença',i:'2026-11-16',f:'2026-11-23',b:'Casa Amarela, Núcleo de Casas Enxaimel',d:'Mostra fotográfica sobre artesãs e artesãos de macramê, mandalas e pontilhismo. Em cartaz até 23 de novembro.'},
+ {c:'porto-alegre',p:'misto',a:1,n:'Porto Alegre Encantada: Natal no Harmonia',i:'2026-12-03',f:'2026-12-23',b:'Parque Harmonia',d:'Área Encantos de Natal gratuita, com corais, feira e acendimento diário de uma árvore de 11 metros entre 19h30 e 20h. A Vila da Harmonia, com Rua do Papai Noel e espetáculo, é paga.',k:'Terça a domingo, das 17h às 23h. Vila: R$ 20 por pessoa nos dias de semana; passe família R$ 200 nos fins de semana.'},
+ {c:'porto-alegre',p:'pago',a:0,n:'Jon Secada e Marina Elali: Canções Eternas',i:'2026-12-01',f:'2026-12-01',b:'Auditório Araújo Vianna',d:'Show de Jon Secada com participação de Marina Elali.'},
  {c:'porto-alegre',p:'pago',a:0,n:'Seal em Porto Alegre',i:'2026-12-02',f:'2026-12-02',b:'Auditório Araújo Vianna',d:'Turnê em que Seal revisita os dois primeiros álbuns, com Crazy, Killer e Kiss from a Rose.',k:'Ingressos na Eventim.'},
- {c:'porto-alegre',p:'pago',a:0,n:'ZZ Top: The Big One',i:'2026-11-18',f:'2026-11-18',b:'KTO Arena',d:'Show da banda texana de rock.'},
- {c:'porto-alegre',p:'pago',a:0,n:'Nando Reis: Pra Você Guardei o Amor',i:'2026-11-19',f:'2026-11-19',b:'Auditório Araújo Vianna',d:'Show da turnê Pra Você Guardei o Amor.'},
- {c:'porto-alegre',p:'pago',a:0,n:'Fresno: Carta de Adeus',i:'2026-11-20',f:'2026-11-20',b:'Auditório Araújo Vianna',d:'Show da turnê Carta de Adeus.'},
- {c:'porto-alegre',p:'consulte',a:0,n:'Exposição Uma Viagem ao Mundo dos Brinquedos',i:'2026-07-14',f:'2026-12-13',b:'Farol Santander',d:'Exposição sobre o universo dos brinquedos no Farol Santander, no Centro Histórico.'},
- {c:'porto-alegre',p:'consulte',a:0,n:'Iberê Camargo: quem sabe, o tempo…',i:'2026-07-27',f:'2027-03-28',b:'Fundação Iberê Camargo',d:'Mostra de Iberê Camargo com curadoria de Carmela Gross.'},
- {c:'porto-alegre',p:'pago',a:0,n:'É Tempo de Rock!',i:'2026-11-21',f:'2026-11-21',b:'Auditório Araújo Vianna',d:'Show com clássicos do rock.'},
- {c:'porto-alegre',p:'pago',a:0,n:'Whindersson Nunes',i:'2026-11-22',f:'2026-11-22',b:'Auditório Araújo Vianna',d:'Show de humor de Whindersson Nunes.'},
- {c:'porto-alegre',p:'pago',a:0,n:'O Grande Encontro',i:'2026-11-24',f:'2026-11-24',b:'Auditório Araújo Vianna',d:'Show do projeto O Grande Encontro.'},
- {c:'porto-alegre',p:'pago',a:1,n:'Chisme Festival 2026',i:'2026-11-28',f:'2026-11-28',b:'Jockey Club do RS',d:'Festival com Aterciopelados, Amaro Freitas, Kleiton & Kledir e outras atrações.'},
+ {c:'porto-alegre',p:'pago',a:0,n:'Pitty',i:'2026-12-04',f:'2026-12-04',b:'Auditório Araújo Vianna',d:'Show de rock de Pitty.'},
+ {c:'porto-alegre',p:'pago',a:0,n:'Nenhum de Nós',i:'2026-12-05',f:'2026-12-05',b:'Auditório Araújo Vianna',d:'Show da banda gaúcha Nenhum de Nós.'},
+ {c:'porto-alegre',p:'gratis',a:0,n:'5º Piquenique no Planetário',i:'2026-12-06',f:'2026-12-06',b:'Planetário da UFRGS',d:'Piquenique com atividades no Planetário da UFRGS.'},
+ {c:'porto-alegre',p:'pago',a:0,n:'Alexandre Pires: Pagonejo Bão',i:'2026-12-10',f:'2026-12-10',b:'Auditório Araújo Vianna',d:'Show de Alexandre Pires.'},
+ {c:'porto-alegre',p:'pago',a:0,n:'Ivan Lins 80 Anos: Um Presente de Natal',i:'2026-12-11',f:'2026-12-11',b:'Teatro do Bourbon Country',d:'Show natalino de Ivan Lins nos seus 80 anos.'},
+ {c:'porto-alegre',p:'pago',a:0,n:'Gaby Amarantos',i:'2026-12-11',f:'2026-12-11',b:'Bar Opinião',d:'Show de Gaby Amarantos.'},
  {c:'porto-alegre',p:'pago',a:0,n:'Lagum',i:'2026-12-11',f:'2026-12-11',b:'Auditório Araújo Vianna',d:'Show da banda Lagum.'},
+ {c:'porto-alegre',p:'gratis',a:0,n:'Caravana de Natal Coca-Cola',i:'2026-12-11',f:'2026-12-11',b:'Viva Open Mall',d:'Passagem da Caravana de Natal Coca-Cola por Porto Alegre.'},
+ {c:'porto-alegre',p:'pago',a:0,n:'Simone',i:'2026-12-13',f:'2026-12-13',b:'Auditório Araújo Vianna, Av. Osvaldo Aranha, 685',d:'Show de Simone às 20h.',k:'Ingressos no Sympla.'},
+ {c:'porto-alegre',p:'consulte',a:0,n:'Exposição Uma Viagem ao Mundo dos Brinquedos',i:'2026-07-14',f:'2026-12-13',b:'Farol Santander',d:'Exposição sobre o universo dos brinquedos no Farol Santander, no Centro Histórico.'},
+ {c:'porto-alegre',p:'consulte',a:0,n:'Concerto de Natal da OSPA',i:'2026-12-19',f:'2026-12-19',b:'Casa da OSPA',d:'Concerto de Natal da Orquestra Sinfônica de Porto Alegre.'},
  {c:'porto-alegre',p:'pago',a:0,n:'Maria Rita',i:'2026-12-19',f:'2026-12-19',b:'Auditório Araújo Vianna',d:'Show de Maria Rita.'},
- {c:'pelotas',p:'consulte',a:0,n:'Cardo Peixoto canta Giamarê e outras canções pretas',i:'2026-11-17',f:'2026-11-17',b:'Theatro Sete de Abril',d:'Show da programação do Novembro Negro de Pelotas.'},
- {c:'pelotas',p:'consulte',a:1,n:'2º Festival da Igualdade Racial',i:'2026-11-20',f:'2026-11-22',b:'Largo do Mercado Público',d:'Shows a partir das 17h: Ojuobá e Dida Larruscain (20/11), Grupo Bom Gosto (21/11) e Arlindinho Cruz (22/11).',k:'Parte do Novembro Negro de Pelotas.'},
- {c:'erechim',p:'consulte',a:0,n:'FRINAPE 2026',i:'2026-11-12',f:'2026-11-22',b:'FRINAPE',d:'Feira regional de Erechim com exposições, shows e gastronomia.'},
- {c:'sao-luiz-gonzaga',p:'gratis',a:0,n:'49ª Feira do Livro de São Luiz Gonzaga',i:'2026-11-12',f:'2026-11-22',b:'Centro de São Luiz Gonzaga',d:'Feira do livro com sessões de autógrafos e atividades culturais.'},
+ {c:'porto-alegre',p:'consulte',a:0,n:'Iberê Camargo: quem sabe, o tempo…',i:'2026-07-27',f:'2027-03-28',b:'Fundação Iberê Camargo',d:'Mostra de Iberê Camargo com curadoria de Carmela Gross.'},
+ {c:'santa-maria',p:'pago',a:1,n:'Morrostock: Reconstruir RS Parte II',i:'2026-12-10',f:'2026-12-13',b:'Balneário Ouro Verde',d:'Festival com Pata de Elefante, Amanda Gabana, Quem é você Alice?, Renato Borghetti, Tum Toin Foin, Zudizilla e convidados da Argentina e do Paraguai.',k:'Ingressos no Sympla a partir de R$ 90.'},
  {c:'sao-luiz-gonzaga',p:'consulte',a:1,n:'Natal Luz das Missões',i:'2026-11-25',f:'2026-12-25',b:'Centro de São Luiz Gonzaga',d:'Programação de Natal com iluminação e atrações na cidade.'},
  {c:'sapiranga',p:'consulte',a:1,n:'Natal das Rosas',i:'2026-12-01',f:'2026-12-31',b:'Centro de Sapiranga',d:'Programação de Natal na Cidade das Rosas.'},
  {c:'porto-xavier',p:'consulte',a:1,n:'Natal Sem Fronteiras',i:'2026-12-01',f:'2026-12-24',b:'Centro de Porto Xavier',d:'Programação de Natal na fronteira com a Argentina.'},
@@ -2496,8 +2495,7 @@ const EVENTOS = [
  {c:'lagoa-bonita-do-sul',p:'consulte',a:1,n:'Natal em Canto',i:'2026-12-04',f:'2026-12-18',b:'Centro de Lagoa Bonita do Sul',d:'Programação de Natal com apresentações musicais.'},
  {c:'novo-hamburgo',p:'consulte',a:1,n:'41º Rodeio Interestadual de Lomba Grande',i:'2026-12-05',f:'2026-12-07',b:'Lomba Grande',d:'Rodeio crioulo tradicional de Novo Hamburgo.'},
  {c:'cachoeira-do-sul',p:'gratis',a:1,n:'Festival Estadual de Bandas Marciais',i:'2026-12-06',f:'2026-12-06',b:'Cachoeira do Sul',d:'Bandas marciais de todo o estado em apresentação.'},
- {c:'dom-pedrito',p:'consulte',a:1,n:'Natal da Paz',i:'2026-12-13',f:'2026-12-22',b:'Centro de Dom Pedrito',d:'Programação de Natal da cidade.'},
- {c:'lajeado',p:'pago',a:0,n:'Expovale Construmóbil 2026',i:'2026-11-12',f:'2026-11-22',b:'Parque do Imigrante',d:'Feira do Vale do Taquari com cerca de 400 expositores, gastronomia, parque de diversões e show do Nenhum de Nós. Funciona de 12 a 15 e de 18 a 22 de novembro. Ingresso R$ 14 em expovale.org.br.'}
+ {c:'dom-pedrito',p:'consulte',a:1,n:'Natal da Paz',i:'2026-12-13',f:'2026-12-22',b:'Centro de Dom Pedrito',d:'Programação de Natal da cidade.'}
 ];
 // evento sem coordenada própria fica no centro da cidade
 for(const e of EVENTOS) if(e.lat==null){ e.lat = CIDADES[e.c].lat+0.002; e.lon = CIDADES[e.c].lon+0.002; }
